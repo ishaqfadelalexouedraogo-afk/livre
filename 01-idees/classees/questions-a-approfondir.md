@@ -10,5 +10,10 @@ Répondre à ces questions lors des prochaines dictées : elles donneront des sc
 - Quels « obstacles que tu n'imaginais pas » ? Un exemple concret.
 - La campagne de délégué général : qui était en face, qu'as-tu ressenti le jour de la défaite ?
 - Le « vide intérieur » : quand l'as-tu ressenti le plus fort ?
-- Comment et quand as-tu découvert Dieu de manière personnelle ?
-- Es-tu finalement parti au Canada ? Où en es-tu aujourd'hui (études, travail) ?
+- Pourquoi le Canada n'a-t-il finalement pas pu se faire ?
+- Quels sont les « détails » de la demande de visa pour la France ? (refus, délais, argent, un moment de prière précis ?)
+- La trahison : qui, quoi, comment l'as-tu appris ? (sans forcément nommer la personne dans le livre)
+- La relation : combien de temps a-t-elle duré ? Qu'est-ce qui t'a rapproché de Dieu à ce moment-là ?
+- Musulman, catholique… vers quelle foi t'es-tu tourné à l'université ? Une église, une communauté, une personne t'a-t-elle guidé ?
+- Une prière exaucée dont tu te souviens précisément ?
+- Où en es-tu aujourd'hui (école en France, études, travail) ?

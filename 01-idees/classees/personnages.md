@@ -5,4 +5,4 @@
 - **Ma mère** : catholique.
 - **Mes deux frères** : (prénoms, âges, relation avec eux ?)
 - **Les amis du lycée** : fils de ministres, enfants de grandes personnalités ; « de très belles rencontres ».
-- **La copine de l'université** : (suite du récit à venir)
+- **La copine de l'université** : la relation à travers laquelle commence ma question sur Dieu ; puis une trahison (par elle ? à préciser) qui sert de déclic.

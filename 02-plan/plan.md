@@ -11,6 +11,10 @@
 | 6 | Le bac et la promesse du Canada | Le tournant, la sagesse du père | 💡 idée |
 | 7 | Apprendre à diriger | Formations, associatif, réseau, la campagne perdue | 💡 idée |
 | 8 | Le vide | Malgré tout, quelque chose manque… | 💡 idée |
-| 9 | La rencontre | (suite du récit à venir) | 💡 idée |
+| 9 | La rencontre | Une relation, et le début de ma question sur Dieu | 💡 idée |
+| 10 | Ne pas se perdre pour quelqu'un | Message aux jeunes : ambitions vs. relation | 💡 idée |
+| 11 | Dieu était là depuis le début | L'intellect, les prières, la présence reconnue après coup | 💡 idée |
+| 12 | La trahison | Le déclic : se concentrer | 💡 idée |
+| 13 | Le miracle du visa | Adieu Canada, cap sur la France (suite à venir) | 💡 idée |
 
 Statuts : 💡 idée → 📝 plan → ✍️ en cours → ✅ rédigé → 🔍 relu
